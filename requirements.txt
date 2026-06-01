@@ -1,0 +1,8 @@
+requests
+python-dotenv
+boto3
+pandas
+dagster
+dagster-webserver
+snowflake-connector-python[pandas]
+cryptography
