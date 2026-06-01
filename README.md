@@ -1,6 +1,6 @@
 # Data Engineering Technical Assessment
 
-This repository contains a data engineering pipeline created as a technical assessment for a job interview.
+A production-style ETL pipeline ingesting 60+ years of global ecological footprint data from the Global Footprint Network API into Snowflake, supporting country-level carbon footprint analysis and trend monitoring.
 
 ---
 
