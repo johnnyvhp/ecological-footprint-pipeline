@@ -1,6 +1,6 @@
 # Data Engineering Technical Assessment
 
-This repository contains a data engineering pipeline sharing a common Snowflake environment and a single `.env` configuration file.
+This repository contains a data engineering pipeline created as a technical assessment for a job interview.
 
 ---
 
@@ -20,7 +20,7 @@ data-engineering-assessment/
 
 ---
 
-## Shared Setup
+## Setup
 
 ### 1. Prerequisites
 
